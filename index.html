@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Reservation Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🎟 Ticket Counter</h1>
+            <p class="subtitle">Queue Data Structure Simulation</p>
+        </header>
+
+        <div class="controls-section">
+            <!-- Input -->
+            <div class="input-group">
+                <input type="text" id="customerInput" placeholder="Enter customer name or ID..." maxlength="15">
+                <button class="btn-add" onclick="enqueueCustomer()">
+                    Add to Queue
+                </button>
+            </div>
+
+            <!-- Operations -->
+            <div class="actions-group">
+                <button class="btn-serve" onclick="dequeueCustomer()">Serve Customer</button>
+                <button class="btn-peek" onclick="peekCustomer()">Show Next</button>
+                <button class="btn-display" onclick="displayQueue()">Refresh View</button>
+            </div>
+        </div>
+
+        <!-- Feedback Area -->
+        <div id="statusMessage" class="status-message status-neutral">
+            Waiting for operations...
+        </div>
+
+        <!-- Visual Representation -->
+        <div class="queue-display" id="queueContainer">
+            <!-- Labels indicating direction -->
+            <div class="queue-label label-head">HEAD (Served First)</div>
+            <div class="queue-label label-tail">TAIL</div>
+            
+            <!-- Queue items will be injected here by JS -->
+            <div class="empty-placeholder">Queue is currently empty</div>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+</html>
